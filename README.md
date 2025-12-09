@@ -1,74 +1,166 @@
-# React + TypeScript + Vite
+Triple S International – Website Frontend
+A modern, easy-to-use website designed for customers, staff, and partners.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+📌 Overview
 
-Currently, two official plugins are available:
+This project is the official website for Triple S International Company Ltd.
+The goal is to create a beautiful, fast, and professional online presence that:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Builds trust with visitors
 
-## React Compiler
+Shows products clearly
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Allows customers to browse and learn about the business
 
-## Expanding the ESLint configuration
+Helps the company manage content easily
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+Works on all devices (phones, tablets, laptops)
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+✨ What This Project Includes
+1. Homepage
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+A welcoming first impression that includes:
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+Hero banner (big welcome section)
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Featured products
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+Categories
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
-# ecommerce-frontend-triples
+Newsletter signup
+
+Footer with quick links and contact info
+
+2. Login & Register Pages
+
+Clean, polished, and user-friendly authentication pages:
+
+Email & password login
+
+Password visibility toggle
+
+Error messages that guide users gently
+
+Social login buttons for Google & Facebook
+
+Smooth animations and modern layout
+
+3. Product System
+
+Product cards showing images, pricing, ratings, discount badges, and more
+
+Category cards for browsing product groups
+
+Featured products section styled professionally
+
+4. Newsletter Signup
+
+Users can enter their email to receive updates
+
+Subtle animations and a modern, friendly design
+
+Encourages customer engagement
+
+5. Footer
+
+A complete footer that includes:
+
+Company information
+
+Customer help links
+
+Account links
+
+Social media icons
+
+Copyright section
+
+🎨 Design Goals
+
+The website is built to look:
+
+Modern
+
+Clean
+
+Professional
+
+Polished
+
+Trustworthy
+
+Every element is centered around giving users the best experience with smooth transitions, balanced spacing, and clear visuals.
+
+📱 Fully Responsive
+
+The site adjusts itself automatically on:
+
+Smartphones
+
+Tablets
+
+Laptops
+
+Large screens
+
+Everything stays readable, organized, and good-looking on any device.
+
+🚀 Future Improvements
+
+These may be added later:
+
+Full product pages
+
+Shopping cart
+
+Checkout system
+
+Admin dashboard
+
+User order history
+
+Real-time stock management
+
+📂 Project Structure (Simple Explanation)
+
+You don’t need technical knowledge — here’s a simple outline:
+
+components/ → Reusable pieces (navbar, footer, hero section, product cards…)
+
+pages/ → Actual screens like Home, Login, Register
+
+assets/ → Images/icons
+
+styles/ → Styling and appearance
+
+App.tsx → Connects everything together
+
+👤 Who Is This For?
+
+This project is for:
+
+Business owners
+
+Customers
+
+Partners
+
+Team members
+
+Anyone shopping or browsing
+
+It makes the company look organized, trustworthy, and modern.
+
+📞 Support
+
+If you ever want to update or improve the website, you can easily add:
+
+New products
+
+New images
+
+New categories
+
+New sections
+
+The system was built with flexibility in mind.
